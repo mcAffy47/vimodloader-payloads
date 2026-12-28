@@ -1,0 +1,34 @@
+name: VIModLoader JSON aktualisieren
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */2 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vimodloader-catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests
+        run: python3 -m unittest discover -s tests
+      - name: Katalog aktualisieren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 sync.py
+      - name: Nur Änderungen veröffentlichen
+        run: |
+          if ! git diff --quiet -- payloads.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add payloads.json
+            git commit -m "VIModLoader: update payload catalog"
+            git push
+          fi
