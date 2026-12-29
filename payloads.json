@@ -4,13 +4,13 @@
     {
       "id": "vimodloader",
       "name": "VIModLoader",
-      "filename": "VImodloader-beta-0.34.elf",
-      "url": "https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.34/VImodloader-beta-0.34.elf",
+      "filename": "VImodloader-beta-0.35.elf",
+      "url": "https://github.com/flashierpeak/VIModLoader/releases/download/beta-0.35/VImodloader-beta-0.35.elf",
       "description": "VIModLoader: PC-Mods für GTA VI auf PS5 (Story-Modus). Firmware- und Spielversion vor Nutzung in den Release-Hinweisen prüfen. Spielstand vorher sichern.",
-      "version": "0.34-beta",
+      "version": "0.35-beta",
       "last_update": "2026-12-28",
       "category": "Game Mods",
-      "checksum": "e948602097457f4ec28e6c4441d1a21c15420f08d686d206eda8ceced46df7a7",
+      "checksum": "109bceaea5ec764fa9100afa64ea76562937f2bf2061e9a7a59815a15a640e8d",
       "author": "flashierpeak",
       "source": "https://github.com/flashierpeak/VIModLoader"
     }
